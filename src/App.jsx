@@ -300,42 +300,34 @@ function MomentIllustration({ momentId }) {
           <circle cx="330" cy="175" r="72" fill="#F25C54" />
           <circle cx="330" cy="175" r="46" fill="#F6CF57" />
           <rect y="190" width="600" height="170" fill="#087F8C" />
-          <rect x="285" y="200" width="90" height="5" rx="2" fill="#F6CF57" />
-          <rect x="265" y="216" width="130" height="5" rx="2" fill="#F6CF57" />
+          {/* Sun reflection shimmer lines on Pacific water */}
+          <rect x="285" y="204" width="90" height="4" rx="2" fill="#F6CF57" />
+          <rect x="265" y="218" width="130" height="4" rx="2" fill="#F6CF57" />
           <rect x="295" y="232" width="70" height="4" rx="2" fill="#F8ECDD" />
-          <polygon points="0,120 145,175 210,275 0,360" fill="#183B57" />
-          <polygon points="165,230 225,195 270,255 190,285" fill="#183B57" />
+          {/* Big Sur coastal headlands & sea stacks */}
+          <polygon points="0,120 120,175 185,360 0,360" fill="#183B57" />
+          <polygon
+            points="185,245 245,195 305,275 235,360 165,360"
+            fill="#183B57"
+          />
+          {/* Breaking sea fog ribbons */}
           <rect
-            x="80"
-            y="162"
-            width="230"
-            height="14"
-            rx="7"
+            x="95"
+            y="158"
+            width="215"
+            height="13"
+            rx="6.5"
             fill="#F8ECDD"
-            opacity="0.85"
+            opacity="0.88"
           />
           <rect
-            x="260"
-            y="184"
-            width="270"
+            x="255"
+            y="182"
+            width="265"
             height="12"
             rx="6"
             fill="#F8ECDD"
-            opacity="0.75"
-          />
-          <path
-            d="M 40 220 Q 110 185 180 225"
-            fill="none"
-            stroke="#F8ECDD"
-            strokeWidth="5"
-          />
-          <line
-            x1="40"
-            y1="196"
-            x2="180"
-            y2="204"
-            stroke="#F8ECDD"
-            strokeWidth="4"
+            opacity="0.78"
           />
         </svg>
       );
@@ -1293,7 +1285,10 @@ export default function App() {
         id="top"
         className="min-h-screen w-full flex flex-col justify-center items-center px-4 pt-20 pb-12 border-b-2 border-[#183B57] bg-[#F8ECDD]"
       >
-        <div className="max-w-4xl w-full mx-auto text-center space-y-6">
+        <div
+          className="max-w-4xl w-full mx-auto text-center space-y-6"
+          style={{ marginLeft: "auto", marginRight: "auto" }}
+        >
           <div className="inline-flex flex-wrap items-center justify-center gap-2 bg-[#183B57] text-[#F8ECDD] px-4 py-1.5 rounded-full font-mono-retro text-xs tracking-widest uppercase">
             <span>2026 ANNUAL FIELD LOG</span>
             <span className="text-[#F6CF57]">•</span>
@@ -1302,18 +1297,24 @@ export default function App() {
             <span>120 MEDIUM FORMAT & AM/FM</span>
           </div>
 
-          <h1 className="font-serif-display text-5xl sm:text-7xl md:text-8xl font-bold text-[#183B57] tracking-tight leading-[0.95]">
+          <h1 className="font-serif-display text-5xl sm:text-7xl md:text-8xl font-bold text-[#183B57] tracking-tight leading-[0.95] text-center">
             400 Miles <br className="sm:hidden" />
             to <span className="text-[#F25C54] italic">Dawn</span>
           </h1>
 
-          <p className="font-mono-retro text-sm sm:text-base text-[#087F8C] font-bold uppercase tracking-widest max-w-xl mx-auto">
+          <p
+            className="font-mono-retro text-sm sm:text-base text-[#087F8C] font-bold uppercase tracking-widest max-w-xl mx-auto text-center"
+            style={{ marginLeft: "auto", marginRight: "auto" }}
+          >
             2026 Year in Review • Cross-Country Van-Life, Medium-Format Sunrise
             Photography & Midnight Indie Radio
           </p>
 
           {/* Hero Medium-Format Horizon Contact Card */}
-          <div className="max-w-xl mx-auto my-6 bg-[#EFE0CD] border-2 border-[#183B57] rounded-2xl p-4 sm:p-6 mf-shadow">
+          <div
+            className="max-w-xl mx-auto my-6 bg-[#EFE0CD] border-2 border-[#183B57] rounded-2xl p-4 sm:p-6 mf-shadow"
+            style={{ marginLeft: "auto", marginRight: "auto" }}
+          >
             <div className="flex justify-between items-center font-mono-retro text-[11px] text-[#183B57]/75 mb-2 border-b border-[#183B57]/20 pb-1.5">
               <span>KODAK PORTRA 400 • 6x7 NEGATIVE</span>
               <span>EXP. 00 / 2026 ARCHIVE</span>
@@ -1673,8 +1674,14 @@ export default function App() {
         id="closing"
         className="min-h-screen w-full flex flex-col justify-center items-center px-4 py-16 bg-[#183B57] text-[#F8ECDD]"
       >
-        <div className="max-w-3xl w-full mx-auto text-center space-y-8">
-          <div className="max-w-xs mx-auto">
+        <div
+          className="max-w-3xl w-full mx-auto text-center space-y-8"
+          style={{ marginLeft: "auto", marginRight: "auto" }}
+        >
+          <div
+            className="max-w-xs mx-auto"
+            style={{ marginLeft: "auto", marginRight: "auto" }}
+          >
             <svg
               viewBox="0 0 260 150"
               className="w-full h-auto"
@@ -1757,14 +1764,24 @@ export default function App() {
             </svg>
           </div>
 
-          <div className="space-y-4">
-            <p className="font-mono-retro text-xs sm:text-sm uppercase tracking-widest text-[#F6CF57]">
+          <div className="space-y-4 text-center">
+            <p className="font-mono-retro text-xs sm:text-sm uppercase tracking-widest text-[#F6CF57] text-center">
               SIGNING OFF FROM FREQUENCY FM 88.9 • DULUTH, MINNESOTA
             </p>
-            <h2 className="font-serif-display text-4xl sm:text-6xl font-bold text-[#F8ECDD] leading-tight">
+            <h2
+              className="font-serif-display text-4xl sm:text-6xl font-bold text-[#F8ECDD] leading-tight text-center"
+              style={{ color: "#F8ECDD" }}
+            >
               Thank you for riding along through the dark to find the light.
             </h2>
-            <p className="font-sans-body text-base sm:text-lg text-[#F8ECDD]/85 max-w-xl mx-auto leading-relaxed">
+            <p
+              className="font-sans-body text-base sm:text-lg text-[#F8ECDD]/85 max-w-xl mx-auto leading-relaxed text-center"
+              style={{
+                marginLeft: "auto",
+                marginRight: "auto",
+                color: "rgba(248, 236, 221, 0.88)",
+              }}
+            >
               Whether you tuned in from a cab on I-90, developed a roll of 120
               film beside me, or stayed awake until the horizon turned
               gold—thank you for making 2026 unforgettable. Keep your headlights

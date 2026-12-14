@@ -45,7 +45,42 @@ Styled after mid-century analog field logs, 120 film contact sheets, and vintage
 ## 🚀 Running Locally
 
 1. **Clone the repository:**
+
    ```bash
    git clone https://github.com/whitgunt77/400-miles-to-dawn.git
    cd 400-miles-to-dawn
    ```
+
+2. **Install dependencies:**
+
+   ```bash
+   npm install
+   ```
+
+3. **Start the development server:**
+
+   ```bash
+   npm run dev
+   ```
+
+4. **Build for production:**
+
+   ```bash
+   npm run build
+   ```
+
+---
+
+## 📁 Project Structure
+
+```text
+400-miles-to-dawn/
+├── public/
+│   └── audio/         # Field tape voice recordings (Chapters 01-06)
+├── src/
+│   ├── App.jsx        # Main interactive timeline, SVG art, Tone.js audio & guestbook
+│   ├── index.css      # Tailwind CSS import
+│   └── main.jsx       # React entry point
+├── index.html         # Document metadata & root mount
+└── package.json       # Project dependencies & scripts
+```
