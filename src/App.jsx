@@ -1398,7 +1398,7 @@ export default function App() {
               <ArrowDown className="w-4 h-4" />
             </a>
             <span className="font-mono-retro text-xs text-[#183B57]/80">
-              Tap any photo card or Field Tape button to hear the midnight
+              Tap any photo card or Listen In button to hear the midnight
               broadcast & camera log
             </span>
           </div>
@@ -1851,7 +1851,7 @@ export default function App() {
                   ) : (
                     <Play className="w-3.5 h-3.5 fill-current" />
                   )}
-                  <span>{isPlaying ? "STOP TAPE" : "PLAY FIELD TAPE"}</span>
+                  <span>{isPlaying ? "STOP TAPE" : "LISTEN IN"}</span>
                 </button>
                 <div className="flex-1 h-2 bg-[#F8ECDD]/20 rounded-full overflow-hidden">
                   <div
